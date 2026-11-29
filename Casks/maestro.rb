@@ -1,6 +1,6 @@
 cask "maestro" do
-  version "0.7.0"
-  sha256 "291c0a97e24548793bc1ae88ef8804e446ffb7e9c6df44c252530b6fe2ef4fa2"
+  version "0.8.0"
+  sha256 "b1b2e280d8b4dd0f763e6ae79049b59b0fe4b5a22b7b7a5c6d9a473ce1bddaef"
 
   url "https://github.com/Leozerbib/homebrew-maestro/releases/download/maestro-v#{version}/Maestro-#{version}-arm64.zip"
   name "Maestro"
