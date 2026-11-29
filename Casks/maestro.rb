@@ -1,10 +1,10 @@
 cask "maestro" do
-  version "0.8.0"
-  sha256 "b1b2e280d8b4dd0f763e6ae79049b59b0fe4b5a22b7b7a5c6d9a473ce1bddaef"
+  version "0.9.0"
+  sha256 "e54ac83749d77ff681aad79bac1189f636d907caa248da64b0430c8d32f288d5"
 
   url "https://github.com/Leozerbib/homebrew-maestro/releases/download/maestro-v#{version}/Maestro-#{version}-arm64.zip"
   name "Maestro"
-  desc "Cockpit for coding agents (Claude Code, Codex, Gemini)"
+  desc "Cockpit for coding agents (Claude Code, Codex, OpenCode, Antigravity)"
   homepage "https://github.com/Leozerbib/homebrew-maestro"
 
   # Le tap porte aussi les releases `tactus-v…` : pas de :github_latest. Forme à confirmer par
@@ -38,9 +38,10 @@ cask "maestro" do
     passe par l'IT : ne contourne rien.
     Mac sans droits admin : installe dans ton dossier d'apps,
       brew install --cask --appdir=~/Applications leozerbib/maestro/maestro
-    Au premier lancement, macOS peut demander l'accès au trousseau
-    (« Maestro Safe Storage ») : choisis « Toujours autoriser », sinon aucun terminal ne
-    s'affiche. Les versions suivantes, signées par la même identité, ne le redemandent plus.
+    Au premier lancement, et à la première ouverture de chaque mise à jour, macOS peut
+    demander ton mot de passe pour le trousseau (« Maestro Safe Storage ») : saisis-le et
+    choisis « Toujours autoriser ». Tes connecteurs n'en dépendent plus : leur clé est gardée
+    à part et survit aux mises à jour.
 
     Maestro is not signed with an Apple Developer account, so macOS blocks it. If you
     trust this archive, clear the quarantine once:
