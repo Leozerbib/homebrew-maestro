@@ -1,7 +1,7 @@
 # Cask de Tactus pour le tap github.com/Leozerbib/homebrew-maestro (fichier Casks/tactus.rb).
 cask "tactus" do
-  version "0.8.0"
-  sha256 "6bd5705de4d4bd28db966d9ea5ccc691717455cf6e65ef9600422d72522d0a97"
+  version "0.9.0"
+  sha256 "2ba8c9096f624fb25bbfad6a903037c80a9553390c3541b9f5e9aab7cd255ffa"
 
   url "https://github.com/Leozerbib/homebrew-maestro/releases/download/tactus-v#{version}/Tactus-#{version}.zip"
   name "Tactus"
