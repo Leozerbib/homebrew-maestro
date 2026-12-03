@@ -9,12 +9,12 @@ Le code source de Maestro vit dans un dépôt privé. Ce dépôt public ne conti
 ### Installer (Mac Apple Silicon, macOS 13 ou plus)
 
 ```sh
-brew install --cask leozerbib/maestro/maestro
+brew install --cask bibstore/maestro/maestro
 ```
 
 **Mac sans droits admin** (`/Applications` interdit en écriture, cas d'un Mac géré) : ajoute `--appdir=~/Applications`, ou une fois pour toutes `export HOMEBREW_CASK_OPTS="--appdir=~/Applications"` dans `~/.zprofile`. Vaut aussi pour Tactus.
 
-Utilise toujours le **nom complet** `leozerbib/maestro/maestro`. Depuis Homebrew 6, un tap tiers n'est pas approuvé d'office. Installer par le nom complet approuve ce cask en un seul geste. Si tu as déjà fait `brew tap leozerbib/maestro`, lance `brew trust --cask leozerbib/maestro/maestro`, puis `brew install --cask maestro`.
+Utilise toujours le **nom complet** `bibstore/maestro/maestro`. Depuis Homebrew 6, un tap tiers n'est pas approuvé d'office. Installer par le nom complet approuve ce cask en un seul geste. Si tu as déjà fait `brew tap bibstore/maestro`, lance `brew trust --cask bibstore/maestro/maestro`, puis `brew install --cask maestro`.
 
 Les Mac Intel ne sont pas pris en charge pour l'instant.
 
@@ -42,7 +42,7 @@ Homebrew vérifie aussi la somme à l'installation.
 ### Mettre à jour
 
 ```sh
-brew upgrade --cask leozerbib/maestro/maestro
+brew upgrade --cask bibstore/maestro/maestro
 ```
 
 À l'ouverture, au plus une fois par jour, Maestro demande à l'API publique de GitHub la dernière release de ce dépôt et affiche une notice si une version plus récente existe. La requête ne transmet que ton adresse IP et l'en-tête `User-Agent: maestro-desktop`, sans aucun jeton. Rien n'est téléchargé ni installé automatiquement. Pour couper l'avis : **Réglages › Général › Mises à jour**.
@@ -58,7 +58,7 @@ brew uninstall --cask --zap maestro    # retire aussi ses réglages
 
 ### Sans Homebrew
 
-Télécharge `Maestro-X.Y.Z-arm64.zip` dans la [release `maestro-vX.Y.Z`](https://github.com/Leozerbib/homebrew-maestro/releases). Double-clique pour décompresser, glisse `Maestro.app` dans `/Applications`, puis suis les étapes du premier lancement.
+Télécharge `Maestro-X.Y.Z-arm64.zip` dans la [release `maestro-vX.Y.Z`](https://github.com/Bibstore/homebrew-maestro/releases). Double-clique pour décompresser, glisse `Maestro.app` dans `/Applications`, puis suis les étapes du premier lancement.
 
 ## Tactus
 
@@ -67,7 +67,7 @@ Tactus est l'Île de Maestro : une bande en haut de l'écran, autour de l'encoch
 ### Installer (Mac Apple Silicon ou Intel, macOS 14 ou plus)
 
 ```sh
-brew install --cask leozerbib/maestro/tactus
+brew install --cask bibstore/maestro/tactus
 ```
 
 Comme pour Maestro, utilise le **nom complet** : il approuve ce cask en un seul geste. Pour se relier, Tactus demande **Maestro 0.2.0 ou plus**.
@@ -87,7 +87,7 @@ Tactus n'a pas d'icône dans le Dock : il vit dans l'Île et dans la barre des m
 ### Mettre à jour, désinstaller
 
 ```sh
-brew upgrade --cask leozerbib/maestro/tactus
+brew upgrade --cask bibstore/maestro/tactus
 brew uninstall --cask tactus
 brew uninstall --cask --zap tactus    # retire aussi ses réglages et journaux
 ```
@@ -110,9 +110,9 @@ Windows (winget) viendra plus tard, depuis ce même dépôt.
 
 Distribution repository for **Maestro**, a cockpit for coding agents, and **Tactus**, its macOS companion. The source code is private; this public repository only holds the casks and the release archives.
 
-- **Install** (Apple Silicon, macOS 13+): `brew install --cask leozerbib/maestro/maestro`. Use the fully qualified name: since Homebrew 6, it trusts the cask in one step.
+- **Install** (Apple Silicon, macOS 13+): `brew install --cask bibstore/maestro/maestro`. Use the fully qualified name: since Homebrew 6, it trusts the cask in one step.
 - **No admin rights**: add `--appdir=~/Applications` (or set `HOMEBREW_CASK_OPTS="--appdir=~/Applications"`).
 - **First launch**: Maestro is ad hoc signed, not notarized. If you trust the archive, `xattr -dr com.apple.quarantine <appdir>/Maestro.app` clears the quarantine once. Open it once, then go to System Settings › Privacy & Security and click **Open Anyway**. The button stays available for about an hour. Allow the keychain prompt for "Maestro Safe Storage".
-- **Update**: `brew upgrade --cask leozerbib/maestro/maestro`. At most once a day on launch, Maestro asks the public GitHub API for the latest release (no token, no data sent) and shows a notice. You can turn it off in Settings › General › Updates.
+- **Update**: `brew upgrade --cask bibstore/maestro/maestro`. At most once a day on launch, Maestro asks the public GitHub API for the latest release (no token, no data sent) and shows a notice. You can turn it off in Settings › General › Updates.
 - **Uninstall**: `brew uninstall --cask --zap maestro`. This never removes `~/.maestro` (server data) or your agents' folders.
-- **Tactus** (Apple Silicon or Intel, macOS 14+): `brew install --cask leozerbib/maestro/tactus`. The Island at the top of the screen; it works alone, and follows Maestro (0.2.0 or later) on the same Mac. To let it act on sessions, pair it with the code from Maestro › Settings › Tactus. Even paired, it only approves a card that is open in front of you. Ad hoc signed: use **Open Anyway** on first launch.
+- **Tactus** (Apple Silicon or Intel, macOS 14+): `brew install --cask bibstore/maestro/tactus`. The Island at the top of the screen; it works alone, and follows Maestro (0.2.0 or later) on the same Mac. To let it act on sessions, pair it with the code from Maestro › Settings › Tactus. Even paired, it only approves a card that is open in front of you. Ad hoc signed: use **Open Anyway** on first launch.
