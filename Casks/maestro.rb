@@ -2,15 +2,15 @@ cask "maestro" do
   version "0.17.0"
   sha256 "b08a3486e6128f3e87d6eca719cf278a5cb04bcbcc34fc2b20d0884481ab5c4a"
 
-  url "https://github.com/Bibstore/homebrew-maestro/releases/download/maestro-v#{version}/Maestro-#{version}-arm64.zip"
+  url "https://github.com/bibzshop/homebrew-maestro/releases/download/maestro-v#{version}/Maestro-#{version}-arm64.zip"
   name "Maestro"
   desc "Cockpit for coding agents (Claude Code, Codex, OpenCode, Antigravity)"
-  homepage "https://github.com/Bibstore/homebrew-maestro"
+  homepage "https://github.com/bibzshop/homebrew-maestro"
 
   # Le tap porte aussi les releases `tactus-v…` : pas de :github_latest. Forme à confirmer par
   # `brew livecheck --cask` (lot B) ; sinon `url` + `regex` sur la page des releases.
   livecheck do
-    url "https://github.com/Bibstore/homebrew-maestro/releases"
+    url "https://github.com/bibzshop/homebrew-maestro/releases"
     regex(/^maestro-v(\d+(?:\.\d+)+)$/i)
     strategy :github_releases
   end
@@ -37,7 +37,7 @@ cask "maestro" do
     « Ouvrir quand même ». Sur un Mac géré, si un outil de l'entreprise le bloque,
     passe par l'IT : ne contourne rien.
     Mac sans droits admin : installe dans ton dossier d'apps,
-      brew install --cask --appdir=~/Applications bibstore/maestro/maestro
+      brew install --cask --appdir=~/Applications bibzshop/maestro/maestro
     Au premier lancement, et à la première ouverture de chaque mise à jour, macOS peut
     demander ton mot de passe pour le trousseau (« Maestro Safe Storage ») : saisis-le et
     choisis « Toujours autoriser ». Tes connecteurs n'en dépendent plus : leur clé est gardée

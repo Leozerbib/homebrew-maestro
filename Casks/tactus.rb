@@ -1,12 +1,12 @@
-# Cask de Tactus pour le tap github.com/Bibstore/homebrew-maestro (fichier Casks/tactus.rb).
+# Cask de Tactus pour le tap github.com/bibzshop/homebrew-maestro (fichier Casks/tactus.rb).
 cask "tactus" do
   version "0.10.0"
   sha256 "49fd7d9862953e9e0f1acb3beca5d60892d14468fd912f035120ce75e57278f3"
 
-  url "https://github.com/Bibstore/homebrew-maestro/releases/download/tactus-v#{version}/Tactus-#{version}.zip"
+  url "https://github.com/bibzshop/homebrew-maestro/releases/download/tactus-v#{version}/Tactus-#{version}.zip"
   name "Tactus"
   desc "Island at the top of the screen, companion of the Maestro agent cockpit"
-  homepage "https://github.com/Bibstore/homebrew-maestro"
+  homepage "https://github.com/bibzshop/homebrew-maestro"
 
   livecheck do
     url :url
@@ -35,7 +35,7 @@ cask "tactus" do
     « Ouvrir quand même ». Sur un Mac géré, si un outil de l'entreprise le bloque,
     passe par l'IT : ne contourne rien.
     Mac sans droits admin : installe dans ton dossier d'apps,
-      brew install --cask --appdir=~/Applications bibstore/maestro/tactus
+      brew install --cask --appdir=~/Applications bibzshop/maestro/tactus
     Au premier lancement (et une dernière fois lors du passage depuis une version
     signée ad hoc), macOS demande les autorisations (Trousseau, agenda, micro,
     accessibilité) : choisis « Toujours autoriser » pour le Trousseau. Les versions
